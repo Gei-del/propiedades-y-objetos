@@ -1,4 +1,4 @@
-function Libro(titulo, autor) {
+function libro(titulo, autor) {
   this.titulo = titulo;
   this.autor = autor;
   this.prestado = false;
@@ -22,7 +22,7 @@ function Libro(titulo, autor) {
   };
 }
 
-let libro1 = new Libro("Cien años de soledad", "Gabriel García Márquez");
+let libro1 = new libro("Cien años de soledad", "Gabriel García Márquez");
 
 console.log(libro1.prestar());
 console.log(libro1.prestar());
